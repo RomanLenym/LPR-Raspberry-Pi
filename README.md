@@ -9,7 +9,7 @@ implementado en una Raspberry Pi 4.
 - Institución: Unidades Tecnológicas de Santander (UTS).
 - Programa: Ingeniería Electrónica.
 - Asignatura: Sistemas Operativos.
-- Grupo: E152.
+- Grupo: E151.
 - Docente: Jeyson Castillo Bohórquez.
 - Año: 2026.
 
