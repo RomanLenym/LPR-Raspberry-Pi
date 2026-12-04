@@ -1,0 +1,39 @@
+# Entornos virtuales
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Modelos de inteligencia artificial
+modelos/
+*.pt
+*.pth
+*.onnx
+
+# Bases de datos y registros
+*.sqlite3
+*.sqlite3-*
+*.db
+*.csv
+
+# Datos y resultados experimentales
+datos/
+resultados/
+pruebas/
+diagnostico*/
+respaldos*/
+
+# Archivos comprimidos y respaldos
+*.zip
+*.bak
+*.bak_*
+*.log
+
+# Credenciales
+.env
+.env.*
+*.pem
+*.key

@@ -1,0 +1,8 @@
+ultralytics==8.4.220
+easyocr==1.7.2
+torch==2.7.1+cpu
+torchvision==0.22.1
+opencv-python==4.14.0.94
+numpy==2.2.4
+flask==3.1.1
+picamera2==0.3.39
